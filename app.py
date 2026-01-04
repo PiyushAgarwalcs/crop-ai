@@ -1,17 +1,23 @@
 import gradio as gr
 from inference import predict
 
-demo = gr.Interface(
-    fn=predict,
-    inputs=gr.Image(type="pil"),
-    outputs="text",
-    title="🌾 Crop Disease Detection",
-    description="Upload a leaf image to identify crop disease and remedies."
-)
+# Use Blocks API for better control
+with gr.Blocks() as demo:
+    gr.Markdown("# 🌾 Crop Disease Detection")
+    gr.Markdown("Upload a leaf image to identify crop disease and remedies.")
+    
+    with gr.Row():
+        with gr.Column():
+            image_input = gr.Image(type="pil", label="Upload Leaf Image")
+            predict_btn = gr.Button("Analyze", variant="primary")
+        
+        with gr.Column():
+            output_text = gr.Textbox(label="Results", lines=10)
+    
+    predict_btn.click(fn=predict, inputs=image_input, outputs=output_text)
 
-# demo.launch()
 if __name__ == "__main__":
     demo.launch(
-        #share=True
+        server_name="0.0.0.0",
+        server_port=7860
     )
-
