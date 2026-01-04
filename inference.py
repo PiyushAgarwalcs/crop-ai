@@ -2,8 +2,11 @@ import torch
 import json
 import torchvision.transforms as T
 from PIL import Image
-from src.models.model import build_model
 
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+from src.models.model import build_model
 DEVICE = "cpu"
 NUM_CLASSES = 15
 
