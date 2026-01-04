@@ -1,0 +1,228 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "crop": "Bell Pepper",
+    "disease": "Bacterial Spot",
+    "cause": "Xanthomonas bacteria spread by rain, wind, and contaminated tools",
+    "symptoms": "Small water-soaked spots on leaves that turn brown or black; leaf drop",
+    "remedy": [
+      "Use certified disease-free seeds",
+      "Apply copper-based bactericides",
+      "Avoid overhead irrigation",
+      "Remove infected plant debris"
+    ],
+    "prevention": [
+      "Crop rotation (2–3 years)",
+      "Disinfect tools regularly",
+      "Ensure proper plant spacing"
+    ]
+  },
+
+  "Pepper__bell___healthy": {
+    "crop": "Bell Pepper",
+    "disease": "Healthy",
+    "advice": [
+      "Continue regular irrigation",
+      "Monitor for pests weekly",
+      "Apply balanced fertilizer",
+      "Maintain field hygiene"
+    ]
+  },
+
+  "Potato___Early_blight": {
+    "crop": "Potato",
+    "disease": "Early Blight",
+    "cause": "Fungal infection (Alternaria solani)",
+    "symptoms": "Brown concentric rings on older leaves; yellowing",
+    "remedy": [
+      "Apply fungicides like Mancozeb or Chlorothalonil",
+      "Remove infected leaves",
+      "Improve air circulation"
+    ],
+    "prevention": [
+      "Crop rotation",
+      "Avoid wet foliage",
+      "Use resistant varieties"
+    ]
+  },
+
+  "Potato___Late_blight": {
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "cause": "Fungal-like pathogen (Phytophthora infestans)",
+    "symptoms": "Dark blotches on leaves, white mold underside, tuber rot",
+    "remedy": [
+      "Apply systemic fungicides (Metalaxyl)",
+      "Destroy infected plants immediately",
+      "Avoid irrigation during high humidity"
+    ],
+    "prevention": [
+      "Plant certified seed potatoes",
+      "Monitor weather-based alerts",
+      "Ensure proper drainage"
+    ]
+  },
+
+  "Potato___healthy": {
+    "crop": "Potato",
+    "disease": "Healthy",
+    "advice": [
+      "Maintain soil moisture",
+      "Apply nitrogen in recommended doses",
+      "Inspect leaves regularly"
+    ]
+  },
+
+  "Tomato_Bacterial_spot": {
+    "crop": "Tomato",
+    "disease": "Bacterial Spot",
+    "cause": "Xanthomonas bacteria",
+    "symptoms": "Small dark spots with yellow halos on leaves and fruit",
+    "remedy": [
+      "Use copper sprays",
+      "Remove infected plants",
+      "Avoid working in wet fields"
+    ],
+    "prevention": [
+      "Use disease-free seeds",
+      "Crop rotation",
+      "Proper sanitation"
+    ]
+  },
+
+  "Tomato_Early_blight": {
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "cause": "Fungal infection (Alternaria solani)",
+    "symptoms": "Concentric brown rings on older leaves",
+    "remedy": [
+      "Apply fungicides like Mancozeb",
+      "Prune affected leaves",
+      "Improve airflow"
+    ],
+    "prevention": [
+      "Mulching",
+      "Crop rotation",
+      "Avoid overhead watering"
+    ]
+  },
+
+  "Tomato_Late_blight": {
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "cause": "Phytophthora infestans",
+    "symptoms": "Large greasy lesions; white fungal growth under leaves",
+    "remedy": [
+      "Use systemic fungicides",
+      "Remove infected plants",
+      "Monitor weather closely"
+    ],
+    "prevention": [
+      "Resistant varieties",
+      "Good drainage",
+      "Timely fungicide sprays"
+    ]
+  },
+
+  "Tomato_Leaf_Mold": {
+    "crop": "Tomato",
+    "disease": "Leaf Mold",
+    "cause": "Fungal infection (Passalora fulva)",
+    "symptoms": "Yellow spots on upper leaf surface; olive mold underside",
+    "remedy": [
+      "Apply fungicides",
+      "Reduce humidity",
+      "Improve ventilation"
+    ],
+    "prevention": [
+      "Greenhouse ventilation",
+      "Avoid dense planting"
+    ]
+  },
+
+  "Tomato_Septoria_leaf_spot": {
+    "crop": "Tomato",
+    "disease": "Septoria Leaf Spot",
+    "cause": "Septoria lycopersici fungus",
+    "symptoms": "Small circular spots with dark borders",
+    "remedy": [
+      "Remove infected leaves",
+      "Apply fungicides",
+      "Avoid splashing water"
+    ],
+    "prevention": [
+      "Crop rotation",
+      "Mulching"
+    ]
+  },
+
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "crop": "Tomato",
+    "disease": "Spider Mite Infestation",
+    "cause": "Two-spotted spider mites",
+    "symptoms": "Yellow stippling, webbing on leaves",
+    "remedy": [
+      "Use neem oil or miticides",
+      "Increase humidity",
+      "Spray water to dislodge mites"
+    ],
+    "prevention": [
+      "Regular scouting",
+      "Avoid drought stress"
+    ]
+  },
+
+  "Tomato__Target_Spot": {
+    "crop": "Tomato",
+    "disease": "Target Spot",
+    "cause": "Corynespora cassiicola fungus",
+    "symptoms": "Brown lesions with concentric rings",
+    "remedy": [
+      "Apply fungicides",
+      "Remove infected leaves"
+    ],
+    "prevention": [
+      "Proper spacing",
+      "Crop rotation"
+    ]
+  },
+
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "crop": "Tomato",
+    "disease": "Yellow Leaf Curl Virus",
+    "cause": "Virus transmitted by whiteflies",
+    "symptoms": "Yellow curled leaves, stunted growth",
+    "remedy": [
+      "Control whiteflies",
+      "Remove infected plants"
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Insect-proof nets"
+    ]
+  },
+
+  "Tomato__Tomato_mosaic_virus": {
+    "crop": "Tomato",
+    "disease": "Tomato Mosaic Virus",
+    "cause": "Viral infection via contact",
+    "symptoms": "Mosaic patterns on leaves, distorted growth",
+    "remedy": [
+      "Remove infected plants",
+      "Disinfect tools"
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Avoid tobacco handling"
+    ]
+  },
+
+  "Tomato_healthy": {
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "advice": [
+      "Maintain balanced fertilization",
+      "Regular monitoring",
+      "Ensure adequate sunlight"
+    ]
+  }
+}

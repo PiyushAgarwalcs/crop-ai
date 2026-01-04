@@ -1,12 +1,16 @@
----
-title: Crop Ai
-emoji: 🐠
-colorFrom: purple
-colorTo: blue
-sdk: gradio
-sdk_version: 6.2.0
-app_file: app.py
-pinned: false
----
+# Crop Disease Detection 🌱
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+AI-powered crop disease detection using EfficientNet + ONNX.
+
+## Supported Crops
+- Tomato
+- Potato
+- Pepper
+
+## Features
+- Image-based disease detection
+- Confidence score
+- Remedy suggestions
+
+## Usage
+Upload a leaf image to get instant diagnosis.
